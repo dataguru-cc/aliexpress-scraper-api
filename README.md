@@ -69,38 +69,129 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "phone case",
+  "total_results": 83678,
+  "returned_results": 24,
   "related_searches": [
-    "string"
+    "glass phone case",
+    "medical phone case",
+    "fashion phone case",
+    "lg phone case",
+    "india phone case"
   ],
   "results": [
     {
-      "product_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
+      "product_id": "3256812962226302",
+      "title": "Sanrio Melody Kuromi Cinnamoroll Floral Clear Case for iPhone 17 Air 16 15 14 Plus 13 12 11 Pro Max X XS XR SE 2020 7 8 Silicone",
+      "url": "https://www.aliexpress.com/item/3256812962226302.html",
       "price": {
-        "current_price": 0.0,
-        "formatted_price": "string",
-        "discount_percent": 0.0,
+        "current_price": 1.09,
+        "formatted_price": "US $1.09",
+        "discount_percent": 86,
         "currency": "USD"
       },
       "rating": {
-        "average_rating": 0.0
+        "average_rating": 4.9
       },
-      "units_sold": "string",
-      "image": "string",
+      "units_sold": "755 sold",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2e1597f7fc014a9a89e185cdb423fc21u.jpg",
       "images": [
-        "string"
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2e1597f7fc014a9a89e185cdb423fc21u.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sde0d27dadb9d44a9908df1a8dfb6b4ae3.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5cac7b3040064a40bc74faa80f89f22dZ.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc04fdbbb00184243844ee0e07836df0cE.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S72b5499e402f44abbfe02df4bd142229j.jpg"
       ],
-      "free_shipping": false,
-      "delivery_estimate": "string",
+      "free_shipping": true,
+      "delivery_estimate": "Fastest delivery in 7 days",
       "attributes": [
-        "string"
+        "Sanrio",
+        "Transparent",
+        "Phone Cases",
+        "iPhone 14 Pro Max",
+        "X500 Pro Max"
       ],
       "badges": [
-        "string"
+        "$6.86 saved",
+        "New shoppers - $6.86",
+        "Extra 2% off with coins"
+      ],
+      "sponsored": false
+    },
+    {
+      "product_id": "3256813091598934",
+      "title": "INS Korean Simple Blue Pink Bow Girl Mirror Cute Phone Case For iPhone 17 16 15 Pro Max 14 13 12 11 XS XR X 7 8 Plus TPU Cover",
+      "url": "https://www.aliexpress.com/item/3256813091598934.html",
+      "price": {
+        "current_price": 1.09,
+        "formatted_price": "US $1.09",
+        "discount_percent": 71,
+        "currency": "USD"
+      },
+      "rating": {
+        "average_rating": 4.9
+      },
+      "units_sold": "1K+ sold",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd58da08b5ba94a8ca1e95899d8680f30s.jpg",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd58da08b5ba94a8ca1e95899d8680f30s.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S17686058394849e99cb322522b477d59v.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sab2748204c3248eca4969fa2a19b44e0x.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S79ed6022f3aa443ba29ff93f513328bcd.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2d4be4d6d4ff4264ad2261a9cba086aaw.jpg"
+      ],
+      "free_shipping": true,
+      "delivery_estimate": "Fastest delivery in 7 days",
+      "attributes": [
+        "iPhone17",
+        "iPhone17 Pro",
+        "iPhone17 Pro Max",
+        "APPLE",
+        "Plastic"
+      ],
+      "badges": [
+        "$2.68 saved",
+        "New shoppers - $2.68",
+        "Extra 2% off with coins"
+      ],
+      "sponsored": false
+    },
+    {
+      "product_id": "3256812317475150",
+      "title": "Luxury Leopard Print Plush Phone Case For Samsung Galaxy Z Flip 8 3 4 5 7 FE With Love Heart Pendant Shockproof Protective Cover",
+      "url": "https://www.aliexpress.com/item/3256812317475150.html",
+      "price": {
+        "current_price": 1.09,
+        "formatted_price": "US $1.09",
+        "discount_percent": 91,
+        "currency": "USD"
+      },
+      "rating": {
+        "average_rating": null
+      },
+      "units_sold": "46 sold",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc7c7ad160ae4780b38d1bd57d5a8fb4s.jpg",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sdc7c7ad160ae4780b38d1bd57d5a8fb4s.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S4d586e2b231740ef9658a1ea1857c969d.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd09832efc3f94b2084f92aa1d6bc611b3.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd036ccabf8df4b32bf188c44000ea9bej.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S92618041817f42c289e72f0b882ad914B.jpg"
+      ],
+      "free_shipping": true,
+      "delivery_estimate": "Fastest delivery in 7 days",
+      "attributes": [
+        "SAMSUNG",
+        "iPhone Cases",
+        "Phone Cases",
+        "Plush",
+        "With Lanyard Accessory"
+      ],
+      "badges": [
+        "$11.34 saved",
+        "New shoppers - $11.34",
+        "Save $11.34",
+        "Extra 1% off with coins"
       ],
       "sponsored": false
     }
