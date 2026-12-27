@@ -44,7 +44,7 @@ Search AliExpress by keyword and get matching products with titles, prices, disc
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/aliexpress/products/search`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/aliexpress-product-search/
 - Documentation: https://dataguru.cc/documentation/aliexpress-product-search/
 
