@@ -2,13 +2,13 @@
 
 Scrape AliExpress with a JSON API. This repo has working Python examples for DataGuru's AliExpress scraper API: AliExpress Product Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0009 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## AliExpress APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [AliExpress Product Search](#aliexpress-product-search) | Search AliExpress by keyword and get matching products with titles, prices, discounts, ratings, units sold, images, and shipping details. | $0.0008 | [https://dataguru.cc/apis/aliexpress-product-search/](https://dataguru.cc/apis/aliexpress-product-search/) |
+| [AliExpress Product Search](#aliexpress-product-search) | Search AliExpress by keyword and get matching products with titles, prices, discounts, ratings, units sold, images, and shipping details. | $0.0009 | [https://dataguru.cc/apis/aliexpress-product-search/](https://dataguru.cc/apis/aliexpress-product-search/) |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search AliExpress by keyword and get matching products with titles, prices, discounts, ratings, units sold, images, and shipping details.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/aliexpress/products/search`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0009 per successful request ($0.90 per 1,000)
 - Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/aliexpress-product-search/
 - Documentation: https://dataguru.cc/documentation/aliexpress-product-search/
@@ -51,10 +51,10 @@ Search AliExpress by keyword and get matching products with titles, prices, disc
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `limit` | integer | no | Maximum number of search results to return (up to 60). Default: `24`. |
-| `location` | string | no | Two-letter country code (default US). Prices and currency follow this country. |
+| `location` | string | no | Two-letter country code (default US). Prices, currency and title language follow this country. |
 | `query` | string | yes | Search keywords, e.g. "bluetooth headphones" |
 
-**Response fields:** `query`, `total_results`, `returned_results`, `related_searches`, `results`, plus `_metadata`
+**Response fields:** `query`, `total_results`, `returned_results`, `result_type`, `related_searches`, `results`, plus `_metadata`
 
 ```bash
 curl -X POST "https://api.dataguru.cc/api/v1/aliexpress/products/search" \
